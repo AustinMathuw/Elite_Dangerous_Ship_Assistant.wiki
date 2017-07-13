@@ -127,3 +127,105 @@ _Advanced:_
 ![](https://hackster.imgix.net/uploads/attachments/237441/7m36KaiBWgh1lcpM7rtG.png?auto=compress%2Cformat&w=680&h=510&fit=max)
 
 Nice job! You created the skill! Now you can go to your Alexa-enabled device and open the the skill using its invocation name. If you want the published version, it's located [here](http://alexa.amazon.com/spa/index.html#skills/dp/B01NA9AJES/?ref=skill_dsk_skb_sr_0). After the skill has been tested, you may move on to the Computer Application set up. Remember to follow the advanced creation method.
+
+## Part 2: Computer Application
+In order for Alexa to be able to send commands and receive information, I needed to create a way to bridge the game to my skill. My method of bridging depended on the creation of two programs that needed to be run on the user's Windows 10 computer. The next two sections describe each program and will guide you on how to get them working on your computer.
+
+
+*Note:* You must have a computer running Windows 10 to continue and, if you intend on following the advanced creation method, you must also have Visual Studio 2015. You can download it here.
+
+### Part 2.1: Alexa Communication Program
+The first program that I made was a Windows Universal Application that serves two functions: to send ship information to Alexa and to receive incoming commands from Alexa. In order to send the ship information, the program publishes a JSON message, built from my second program, to the user's PubNub information channel. To receive information, the program calls into the user's PubNub command channel history, pull the most recent command from Alexa, and build a JSON file for my second program to read. Both of these functions act simultaneously, so my skill can run with minimal delay.
+
+How to set up:
+
+_Simple:_
+
+1.) Download my Git repository here. Extract it, navigate to the "ComputerApp" folder, then to the "Simple Install" folder, and finally to the "Universal Windows App" folder.
+
+2.) Double-click the "APPXBUNDLE" file.
+
+APPXBUNDLE File is highlighted in blue
+
+3.) App Installer should open and ask you if you want to install "PubnubWindowsStore". Click install.
+
+Click install when App Installer opens
+
+4.) When App Installer finishes installing the application, you will be able to start it by going searching for "Elite Dangerous Alexa Send".
+
+5.) When it starts, it will prompt you to enter your session id. This is the id Alexa will send to your Alexa App. Enter it and press the continue button.
+
+6.) After you get the program running, you can move on to the next part of the Computer Application set up. Remember to follow the Simple creation method.
+
+_Advanced:_
+
+1.) Download my Git repository here. Extract it, navigate to the "ComputerApp" folder, then to the "Advanced Install" folder.
+
+2.) Double-click "ComputerApp.sln". Visual Studio should open.
+
+3.) Both applications are in this solution. We are focusing on "PubnubWindowsStore". Right-click the project and make it the startup project.
+
+4.) All of the functionality of this application are in the following files:
+
+    PubnubDemoStart.xaml.cs
+    PubnubOperation.xaml.cs
+
+They can be found under their respective XAML files. Each file is commented, but if you have any specific questions, you can leave a comment below.
+
+Double-click "PubnubDemoStart.xaml.cs"
+
+5.) If you are hosting your own version of the skill, enter your info in this file.
+
+6.) Now you can click the debug button and run the program.
+
+The debug button is located near the top of Visual Studio
+Nice job! You created the first application! You may move on to the next part of the Computer Application set up. Remember to follow the advanced creation method.
+
+### Part 2.2: Elite Dangerous Communication Program
+The second program that I made was a Windows C# Console Application that also serves two functions: to build the ship information JSON message and to send key presses to the game from the commands JSON message recieved from Alexa. As I stated before, Elite Dangerous logs all user events into a log file in JSON format. My program takes these logs, reads all of the events, builds a ship information JSON message, and makes them available for my Windows Universal Application to send to Alexa. This program also reads the commands message from my Windows Universal Application and associates the commands to specific sequences of virtual key presses that are sent to the game to carry out function in-game.
+
+*Note:* The Universal Windows App needs to be closed before moving on.
+
+How to set up:
+
+_Simple:_
+
+1.) Navigate to the "ComputerApp" folder that you extracted earlier, then to the "Simple Install" folder, and finally to the "Console App" folder.
+
+2.) Double-click the "setup" application.
+
+3.) When the confirmation message appears, click "Install".
+
+4.) After the installation completes, you should see a black box, and, if you have Elite Dangerous Engineers update, there also may be some text as well.
+
+Well done! You have finished setting up the entire project. You can now open the Universal Windows Application and input your session ID when prompted. You can also start your game and enjoy using Alexa with Elite Dangerous. If you need to configure your keybindings, you should continue to part 3.
+
+Note: When you want to start these programs, you must start the Console Application BEFORE you start the Universal Windows Application.
+
+Advanced:
+
+1.) Navigate to the "ComputerApp" folder that you extracted earlier, then to the "Advanced Install" folder.
+
+2.) Double-click "ComputerApp.sln". Visual Studio should open.
+
+3.) Both applications are in this solution. We are focusing on "eliteDtoAlexa". Right-click the project and make it the startup project.
+
+4.) All of the functionality of this application is in "Program.cs". This file is commented, but if you have any specific questions, you can leave a comment below.
+
+Double-click "Program.cs".
+
+5.) Now you can click the start button and run the program.
+
+Well done! You have finished setting up the entire project. You can now open the Universal Windows Application and input your session ID when prompted. You can also start your game and enjoy using Alexa with Elite Dangerous. If you need to configure your keybindings, you should continue to part 3.
+
+*Note:* When you want to start these programs, you must start the Console Application BEFORE you start the Universal Windows Application.
+
+## Part 3: Configuring Elite Dangerous
+The last step that you need to do is set Elite Dangerous's keybindings. I used the same keybindings as the HCS VoicePacks, so if you have used any of their packs before, you can use your previous keybindings, or you can refer to the following video to set your keybindings.
+
+
+Video Credit: HCS VoicePacks LTD
+If you want to use your own keybindings, then you can edit the "Program.cs" file in the Console Application (Part 2.2 Advanced Method).
+
+## Additional Information
+My project is not endorsed by Frontier Developments PLC, Elite Dangerous, or HCS VoicePacks LTD.
