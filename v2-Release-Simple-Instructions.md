@@ -40,19 +40,22 @@ How to set up:
 
 _Simple:_
 
-1.) Navigate to the "ComputerApp" folder that you extracted earlier, then to the "Simple Install" folder, and finally to the "Console App" folder.
+1.) Download my release folder [here](https://github.com/AustinMathuw/Elite_Dangerous_Ship_Assistant/releases/download/2.0/Simple_Install.zip) and extract.
 
 2.) Double-click the "setup" application.
 
 3.) When the confirmation message appears, click "Install".
 
-4.) After the installation completes, you should see a black box, and, if you have Elite Dangerous Engineers update, there also may be some text as well.
+**Note:** A popup window may appear saying "Windows protected your PC". If this happens, click "More Info", then click "Run anyway".
+
+4.) After the installation completes, the application should open.
 
 Well done! You have finished setting up the entire project. You can now open the Windows C# Console Application and input your session ID when prompted. You can also start your game and enjoy using Alexa with Elite Dangerous. If you need to configure your keybindings, you should continue to part 3.
 
 ## Part 3: Configuring Elite Dangerous
 The last step that you need to do is set Elite Dangerous's keybindings. I used the same keybindings as the HCS VoicePacks, so if you have used any of their packs before, you can use your previous keybindings, or you can refer to the following video to set your keybindings.
 
+[HCS Keybindings Video](https://youtu.be/ms3bL1wBBFg)
 
 Video Credit: HCS VoicePacks LTD
 If you want to use your own keybindings, then you can edit the "Program.cs" file in the Console Application (Part 2.2 Advanced Method).
