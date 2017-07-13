@@ -36,7 +36,7 @@ The Elite Dangerous Star Map is a public API that is maintained by fans of Elite
 ## Part 2: Computer Application
 In order for Alexa to be able to send commands and receive information, I needed to create a way to bridge the game to my skill. To act as the bridge, I made a Windows C# Console Application that serves two functions: to build the ship information JSON message and to send key presses to the game from the commands JSON message received from Alexa. My program takes these logs, reads all of the events, builds a ship information JSON message, and sends to Alexa. This program also reads the commands message sent from Alexa and associates the commands to specific sequences of virtual key presses that are sent to the game to carry out functions in-game.
 
-How to set up:
+### How to set up:
 
 _Simple:_
 
