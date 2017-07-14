@@ -1,4 +1,22 @@
+# Introduction
+Have you ever played a game, perhaps a virtual reality game, and wondered, "What if I could use my voice as my controller?"
 
+That question inspired my idea to implement Alexa into my space ship in Elite Dangerous, an exploration, trading, and combat game, in which you can explore the Milky Way Galaxy on a galactic scale.
+
+![Elite Dangerous Screenshot](https://hackster.imgix.net/uploads/attachments/237386/FxyuAb2PTu59FGP2Uuvi.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+When I first researched this question, I found that Elite Dangerous did have a way to control your spaceship with your voice. It was a third party product that was essentially voice recognition software that would respond to you by selecting a random sound file and simulated a key press to operate a specific function on your ship. I personally found this very limiting, because this did not actually allow you to talk to your ship. I wanted the functionality to ask where I was in space and actually get a response back, and, after more research, I found that there was not a way to do this yet.
+
+Being a 16 year old gamer with experience with Alexa, I knew that I would love some sort of interactive voice implementation.
+
+So I created one...
+
+# How does my project work?
+My project has 3 parts. As we go through each part, I will describe the part's processes and will give you a walk-through on how to construct each part. Please note that I have two creation methods, Simple and Advanced.
+
+Simple is for those who what to run the skill without going in depth into the code. Advanced is for those who want to add on to the project and make it their own.
+
+Let's begin!
 
 ## Part 1: Alexa Skill
 My Alexa skill was written in Node.js and is hosted on Amazon's Lambda web service. To open the skill, simply say "Alexa, open ship assistant." Alexa will send you a card on your Alexa app containing your session id. This id will need to be entered into the application on your computer later on. By asking the skill for help or referencing the Voice User Interface Diagram provided below, you should be able to navigate the skill with ease. When you give a command to Alexa, the request is sent through a PubNub virtual device and this is where the communication between the skill and their computer takes place.
