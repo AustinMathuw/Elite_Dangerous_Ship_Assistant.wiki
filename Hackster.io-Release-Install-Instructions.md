@@ -1,3 +1,6 @@
+# v2 Update:
+I have updated this project to version 2. Version 2 eliminates the need for the Universal Windows App, enabling the project to work on other versions of Windows. Simple install instructions for version 2 can be found [here](https://github.com/AustinMathuw/Elite_Dangerous_Ship_Assistant/wiki/v2-Release-Simple-Instructions).
+
 # Introduction
 Have you ever played a game, perhaps a virtual reality game, and wondered, "What if I could use my voice as my controller?"
 
@@ -129,6 +132,9 @@ _Advanced:_
 Nice job! You created the skill! Now you can go to your Alexa-enabled device and open the the skill using its invocation name. If you want the published version, it's located [here](http://alexa.amazon.com/spa/index.html#skills/dp/B01NA9AJES/?ref=skill_dsk_skb_sr_0). After the skill has been tested, you may move on to the Computer Application set up. Remember to follow the advanced creation method.
 
 ## Part 2: Computer Application
+
+**Note:** I have updated this project to version 2. Version 2 eliminates the need for the Universal Windows App, enabling the project to work on other versions of Windows. Simple install instructions for version 2 can be found [here](https://github.com/AustinMathuw/Elite_Dangerous_Ship_Assistant/wiki/v2-Release-Simple-Instructions).  If you do not wish to use version 2, this method will still work, but only for the Advanced set up method.
+
 In order for Alexa to be able to send commands and receive information, I needed to create a way to bridge the game to my skill. My method of bridging depended on the creation of two programs that needed to be run on the user's Windows 10 computer. The next two sections describe each program and will guide you on how to get them working on your computer.
 
 
